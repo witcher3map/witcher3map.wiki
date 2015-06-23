@@ -6,6 +6,8 @@ This is the main map selection page when you visit witcher3map.com.  Click a map
 ## Return to Map Selection Page
 Click the Witcher 3 logo to return to the map selection page.
 
+![](https://github.com/untamed0/witcher3map/blob/master/files/img/logo-small.png)
+
 ## Moving the Map
 Click and drag to move the map around.
 
