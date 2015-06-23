@@ -1,5 +1,6 @@
 ## Map Selection Page
 This is the main map selection page when you visit witcher3map.com.  Click a map to load that map in your browser for use:
+
 [[images/map-selection-page.png]]
 
 ## Return to Map Selection Page
