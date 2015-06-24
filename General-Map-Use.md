@@ -25,3 +25,10 @@ Use the zoom buttons in the upper-right corner to zoom in/zoom out.
 Alternatively, you can use the scroll-wheel on your mouse to do the same.
 
 _For mobile devices_, you can pinch to zoom, double-tap on the map to zoom, or use the buttons in the upper-right corner of the map.
+
+---
+
+#### Fullscreen
+The fullscreen button can be clicked (or tapped on mobile) to make the map run in fullscreen mode.
+
+[[images/buttons-fullscreen.png]]
