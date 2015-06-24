@@ -1,5 +1,3 @@
-# witcher3map Features
-
 * Interactive map featuring all markers in game (plus some extra ones)
 * Mobile and tablet friendly
 * Clean interface, absolutely no ads
