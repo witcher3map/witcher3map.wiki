@@ -1,1 +1,0 @@
-<a href="#" onclick="javascript:location='http://translate.google.com/translate?langpair=auto|en&u='+encodeURIComponent(location)">Translate</a>
